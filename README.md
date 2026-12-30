@@ -1,4 +1,4 @@
-﻿# QUIZZY OTA Release Repository
+# QUIZZY OTA Release Repository
 
 This repository hosts Quizzy Android APK releases and update metadata (`version.json`) so in-app OTA updates download directly from GitHub without consuming Vercel bandwidth or storage.
 
