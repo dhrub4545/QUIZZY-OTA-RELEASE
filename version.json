@@ -1,0 +1,10 @@
+﻿{
+  "version": "2.1.4",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/dhrub4545/QUIZZY-OTA-RELEASE/releases/latest",
+  "releasePageUrl": "https://github.com/dhrub4545/QUIZZY-OTA-RELEASE/releases/latest",
+  "releaseNotes": "Initial OTA release channel configured for QUIZZY.",
+  "forceUpdate": false,
+  "fileSizeBytes": 0,
+  "publishedAt": "2026-12-30T13:45:00Z"
+}
